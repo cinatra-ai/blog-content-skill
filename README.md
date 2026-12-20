@@ -10,7 +10,7 @@ The operator's guide to Cinatra's Blog Content dashboard: it walks an assistant 
 
 **Development:** Clone the repository and run `node extension-kind-gate.mjs --package-root .` to validate the manifest. The bundle lives in `skills/blog-content/`.
 
-**Troubleshooting:** If the assistant cannot answer blog-dashboard questions, the bundle is not mounted — check that the assistant's skill bundle lists `blog-content`. If publish guidance drifts from the real steps, compare against the current `@cinatra-ai/blog-content-workflow` template.
+**Troubleshooting:** If the assistant cannot answer blog-dashboard questions, the bundle is not mounted — check that the assistant's skill bundle lists `blog-content`. If publish guidance drifts from the real steps, compare it against the current blog content publish template and the description `agent_list` returns for the installed publishing agent.
 
 ## Works with
 
@@ -22,5 +22,5 @@ The operator's guide to Cinatra's Blog Content dashboard: it walks an assistant 
 - Guide the operator through the project→idea→post selection chain and its nine portlets
 - Explain the draft-editor, hero-image, and version-history panes over the selected post
 - Walk through launching the publish workflow with its typed project, post, and instance pickers
-- Describe the template's four-step publish sequence and the read-only status pane, and what its agent step does at each installed publish-agent version
-- Explain what a re-run does at each version: the confirmation gate and the written-back page address at 0.4.x and 0.5.x, the WordPress-draft short-circuit at 0.3.x
+- Describe the template's four-step publish sequence and the read-only status pane, and how its agent step first creates a draft and makes it public only on a second decision
+- Explain what a re-run does: a second draft on the site, the second decision as the guard, and the page address written back onto the post
