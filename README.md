@@ -19,8 +19,8 @@ The operator's guide to Cinatra's Blog Content dashboard: it walks an assistant 
 
 ## Capabilities
 
-- Guide the operator through the project→idea→post selection chain and its nine portlets
+- Guide the operator through the project→idea→post selection chain and the portlets it describes
 - Explain the draft-editor, hero-image, and version-history panes over the selected post
 - Find the publishing agent with `agent_list` and start it with the post, the version and the connected site
-- Describe how the publishing agent first creates a draft and makes it public only on a second decision
-- Explain what a re-run does: a second draft on the site, the second decision as the guard, and the page address written back onto the post
+- Describe what the found agent's own steps do, such as a draft first and a public page only on a second decision
+- Explain what to check before a re-run: the earlier run's status, the draft or post already on the site and the address on the post; a re-run may create a second draft or post, and a guard is named only where the agent's own steps show one

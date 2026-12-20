@@ -2,7 +2,7 @@
   "name": "@cinatra-ai/blog-content-skill",
   "version": "0.1.0",
   "license": "Apache-2.0",
-  "description": "Operator guidance for the Blog Content dashboard surface — the project→idea→post selection chain, the draft-editor/hero-image/version-history panes, and publishing a post through an installed publishing agent found with agent_list: a draft first, made public on a second decision, and what a re-run does. Extracted from @cinatra-ai/assistant-skills (cinatra#2090).",
+  "description": "Operator guidance for the Blog Content dashboard surface — the project→idea→post selection chain, the draft-editor/hero-image/version-history panes, and publishing a post through an installed publishing agent found with agent_list: what its own steps do, such as a draft first and a public page on a second decision, and what to check before a re-run. Extracted from @cinatra-ai/assistant-skills (cinatra#2090).",
   "type": "module",
   "files": [
     "skills"
