@@ -10,6 +10,7 @@
   "cinatra": {
     "apiVersion": "cinatra.ai/v1",
     "kind": "skill",
+    "sdkAbiRange": "^2",
     "displayName": "Blog Content Skill",
     "skillRole": "injectable",
     "dependencies": []
